@@ -1,13 +1,23 @@
-# DevOpsFlow
+# DevOpsFlow — Cloud Deployment & Service Health Console
 
-Full-stack MERN Cloud Deployment & Service Health Dashboard (MongoDB Atlas, Express.js, React.js, Node.js).
+A full-stack MERN (**MongoDB Atlas, Express.js, React.js, Node.js**) cloud infrastructure and deployment management console built for monitoring microservices across **AWS**, **GCP**, and **Azure**.
 
-## Features
-- JWT Authentication & Protected Routes
-- Multi-Cloud Service Registry (AWS, GCP, Azure)
-- Live HTTP Latency Probing & Version Rollouts
-- Automated Jest + Supertest Integration Tests (5/5 Passing)
+## Key Features
+- **JWT Authentication & Workspace Isolation:** Secure registration, login, and role-protected service management.
+- **Multi-Cloud Service Registry:** Full CRUD lifecycle for cloud services across AWS, GCP, and Azure (`production`, `staging`, `development`).
+- **Live Health & Latency Probing:** Automated background probe engine (60s interval) + on-demand HTTP health checks measuring status and latency (`ms`).
+- **Deployment Rollout & Audit Logs:** One-click semantic version rollout bumps (`v1.0.0` -> `v1.0.1`) and real-time operational activity tracking.
+- **Automated Integration Testing:** Jest + Supertest test suite validating health, authentication, and protected service CRUD endpoints (`5/5 passing`).
 
-## Screenshots
-![Dashboard](docs/Screenshot%202026-12-12%20012130.png)
-![Code-Zero & Tests](docs/Screenshot%202026-12-12%20114849.png)
+## Tech Stack
+- **Frontend:** React, Vite, Tailwind CSS, Axios, Lucide Icons
+- **Backend:** Node.js, Express.js, Mongoose, JSON Web Tokens (JWT), BcryptJS
+- **Database:** MongoDB Atlas
+- **Testing & AI Workflow:** Jest, Supertest, Code-Zero VS Code Extension
+
+## Architecture & Project Structure
+```text
+devopsflow/
+├── client/          # React + Vite + Tailwind CSS dashboard UI
+├── server/          # Express REST API, JWT auth, health probe engine, Jest tests
+└── docs/            # Verification screenshots (live UI, Code-Zero workflow, tests)
